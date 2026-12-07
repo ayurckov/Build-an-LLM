@@ -1,0 +1,78 @@
+# Текстовые файлы и датасеты
+*.txt
+*.csv
+*.tsv
+*.json
+*.jsonl
+*.parquet
+*.feather
+*.arrow
+*.h5
+*.hdf5
+*.pkl
+*.pickle
+*.npy
+*.npz
+*.sqlite
+*.db
+data/
+datasets/
+raw_data/
+processed_data/
+
+# Веса моделей, чекпоинты и токенизаторы (ML / LLM)
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.onnx
+*.gguf
+*.ggml
+*.ckpt
+*.pb
+*.tflite
+*.mar
+models/
+checkpoints/
+weights/
+outputs/
+wandb/
+mlruns/
+lightning_logs/
+
+# Кэш Hugging Face и фреймворков
+.cache/
+huggingface/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Виртуальные окружения Python
+venv/
+.venv/
+env/
+ENV/
+.conda/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# Секреты, API-ключи (OpenAI, Hugging Face и др.) и конфиги
+.env
+.env.*
+*.key
+*.pem
+secrets.yaml
+secrets.json
+
+# Логи и системные файлы
+*.log
+logs/
+.DS_Store
+Thumbs.db
+
+# IDE (VS Code, PyCharm)
+.vscode/
+.idea/
+*.swp
